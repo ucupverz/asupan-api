@@ -1,0 +1,6 @@
+flask==3.0.3
+telethon==1.45.0
+requests==2.32.3
+qrcode==8.2
+Pillow==11.3.0
+gunicorn==23.0.0

@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: asupan-api
+    runtime: python
+    plan: free
+    rootDir: .
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /api/config
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_CHAT_ID
+        sync: false
+      - key: TITIPKOPI_STRING_SESSION
+        sync: false
+      - key: SELLER_TELEGRAM
+        value: titipkopi
+      - key: PYTHON_VERSION
+        value: 3.11.9

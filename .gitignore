@@ -1,0 +1,12 @@
+# === secret & data lokal — JANGAN di-commit ===
+*.session
+*.session-journal
+config.json
+session_string.txt
+orders.db
+netflix_orders.db
+static/proof_*.jpg
+static/buyer_*.jpg
+.env
+__pycache__/
+*.pyc
